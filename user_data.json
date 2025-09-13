@@ -1,0 +1,30 @@
+{
+    "admins": [
+        7676429451,
+        659937790
+    ],
+    "workers": [],
+    "active_workers": [
+        659937790
+    ],
+    "service_status": {
+        "ue_small_order": true,
+        "dd_deli": true,
+        "grubhub": true,
+        "dominos": true,
+        "five_guys": true,
+        "pizza_hut": true,
+        "papa_johns": true,
+        "jack_in_the_box": true,
+        "insomnia": true,
+        "panda": true,
+        "jersey_mikes": true,
+        "steak_n_shake": true,
+        "smoothie_king": true
+    },
+    "open_tickets": {},
+    "active_chats": {},
+    "keys": {
+        "2IBH3NVH": 10.0
+    }
+}
